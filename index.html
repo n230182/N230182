@@ -4,12 +4,12 @@
 <head>
     <meta name="viewport" content="width=device-width">
     <title>Vyshnavi_Pati | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body id="top">
-    <header class="1st-header-class">
+    <header class="first-header">
         <div class="container">
             <h3 class="header-name">Vyshnavi Pati</h3>
             <nav class="nav-bar">
@@ -22,13 +22,13 @@
             <button class="theme-btn">Dark</button>
             </div>
     </header>
-    <header class="2nd-header-class">
+    <header class="second-header">
         <h2 class="greeting" id="greeting"></h2>
         <p>Attention is all you need!</p>
-        <img src="1.png" alt="My-Profile">
+        <img src="images/1.png" alt="My-Profile">
     </header>
-    <section class="about">
-        <h3 class="about me">About me</h3>
+    <section class="about" id="about">
+        <h3 class="about">About me</h3>
         <p>I am Vyshnavi Pati, a B.Tech Computer 
             Science student at RGUKT Nuzvid. 
             I have a strong academic background in science 
@@ -39,7 +39,7 @@
             continuously developing my technical 
             knowledge and problem-solving skills.</p>
     </section>
-    <table>
+    <table id="education">
         <caption>Education</caption>
         <thead>
             <tr>
@@ -66,7 +66,7 @@
             </tr>
         </tbody>
     </table>
-    <div>
+    <div id="skills">
         <h3 style="font-weight:bold">Skills</h3>
         <ul>
             <li>Python Programming</li>
@@ -77,16 +77,16 @@
             <li>Prompt Engineering</li>
         </ul>
     </div>
-    <div class="projects">
+    <div class="projects" id="projects">
         <h3 style="font-weight: Bold">Projects</h3>
         <div>
-            <img src="buddy.png">
+            <img src="images/buddy.png">
             <h4>Buddy AI</h4>
             <p>A chatbot that chats like a friend</p>
             <a href="https://buddy-ai-bw79mv532plmnhuqewq2mh.streamlit.app/">View project</a>
         </div>
         <div>
-            <img src="wake.png">
+            <img src="images/wake.png">
             <h4>Buddy AI Keep Alive</h4>
             <p>A GitHub workflow project that stops stremlit deployed
                 Buddy AI from not going into sleep mode 
@@ -94,13 +94,15 @@
             <a href="https://github.com/Vyshnavi-Pati/buddy-ai-keepalive">View project</a>
         </div>
         <div>
-            <img src="w.png">
-            <h4>Buddy AI</h4>
-            <p>A chatbot that chats like a friend</p>
+            <img src="images/w.png">
+            <h4>Whatsapp Group Notifications filter</h4>
+            <p>An ML based whahtsapp group notifications classifier which filters unimportant messages 
+                reducing redundancy
+            </p>
             <a href="https://github.com/Vyshnavi-Pati/Smart_Class_Notification_Filter">View project</a>
         </div>
     </div>
-    <div>
+    <div id="contact">
         <div>
             <h3>Contact</h3>
             <form id="contactForm" action="#" method="post">
