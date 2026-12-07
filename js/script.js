@@ -11,3 +11,14 @@ else{
     greeting.textContent = "Good evening, I am Vyshnavi";
 }
 
+//dark mode
+const themeButton = document.querySelector(".theme-btn");
+themeButton.addEventListener("click", function(){
+document.body.classList.toggle("dark-mode");
+if(document.body.classList.contains("dark-mode")) {
+    themeButton.textContent = "Light";
+}
+else{
+    themeButton.textContent = "Dark";
+}
+});
