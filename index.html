@@ -1,13 +1,12 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-    <meta name="viewport" content="width=device-width">
-    <title>Vyshnavi_Pati | Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vyshnavi Pati | Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
-
 <body id="top">
     <header class="first-header">
         <div class="container">
@@ -19,120 +18,100 @@
                 <a href="#projects">Projects</a>
                 <a href="#contact">Contact</a>
             </nav>
-            <button class="theme-btn">Dark</button>
-            </div>
-    </header>
-    <header class="second-header">
-        <h2 class="greeting" id="greeting"></h2>
-        <p>Be happy to become successful, 
-            just don't let success be the only thing that makes you happy.</p>
-        <div class="profile-picture">
-            <img src="images/1.png" alt="Vyshnavi Profile" class="profile-default">
-            <img src="images/2.png" alt="Vyshnavi Profile" class="profile-hover">
+            <button class="theme-btn" type="button">Dark</button>
         </div>
     </header>
-    <section class="about" id="about">
-        <h3>About me</h3>
-        <p>I am Vyshnavi Pati, a B.Tech Computer 
-            Science student at RGUKT Nuzvid. 
-            I have a strong academic background in science 
-            and mathematics and enjoy learning programming 
-            and exploring new technologies. 
-            I have been working on projects involving 
-            Python, Machine Learning and AI, while 
-            continuously developing my technical 
-            knowledge and problem-solving skills.</p>
-    </section>
-    <table id="education">
-        <caption>Education</caption>
-        <thead>
-            <tr>
-                <th>Course</th>
-                <th>Institute</th>
-                <th>Year</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>B-Tech CSE</td>
-                <td>RGUKT Nuzvid</td>
-                <td>2025-2029</td>
-            </tr>
-            <tr>
-                <td>PUC</td>
-                <td>RGUKT Nuzvid</td>
-                <td>2023-2025</td>
-            </tr>
-            <tr>
-                <td>SSC</td>
-                <td>ZPHS Vullipalem</td>
-                <td>2021-2023</td>
-            </tr>
-        </tbody>
-    </table>
-    <div id="skills">
-        <h3 style="font-weight:bold">Skills</h3>
-        <ul>
-            <li>Python Programming</li>
-            <li>C/C++ Programming</li>
-            <li>Java Programming</li>
-            <li>AI Engineering</li>
-            <li>SQL & Database Management</li>
-            <li>Prompt Engineering</li>
-        </ul>
-    </div>
-    <div class="projects" id="projects">
-        <h3 style="font-weight: Bold">Projects</h3>
-        <div>
-            <img src="images/buddy.png">
-            <h4>Buddy AI</h4>
-            <p>A chatbot that chats like a friend</p>
-            <a href="https://buddy-ai-bw79mv532plmnhuqewq2mh.streamlit.app/">View project</a>
-        </div>
-        <div>
-            <img src="images/wake.png">
-            <h4>Buddy AI Keep Alive</h4>
-            <p>A GitHub workflow project that stops stremlit deployed
-                Buddy AI from not going into sleep mode 
-            </p>
-            <a href="https://github.com/Vyshnavi-Pati/buddy-ai-keepalive">View project</a>
-        </div>
-        <div>
-            <img src="images/w.png">
-            <h4>Whatsapp Group Notifications filter</h4>
-            <p>An ML based whahtsapp group notifications classifier which filters unimportant messages 
-                reducing redundancy
-            </p>
-            <a href="https://github.com/Vyshnavi-Pati/Smart_Class_Notification_Filter">View project</a>
-        </div>
-    </div>
-    <div id="contact">
-        <div>
-            <h3>Contact</h3>
-            <form id="contactForm" action="#" method="post">
-                <input type="text" id="name" name="name" 
-                placeholder="Your Name" required>
-                <input type="text" id="mail" name="mail" 
-                placeholder="Your Email ID" required>
-                <textarea id="msg" name="msg" rows="3"
-                placeholder="Your Message"></textarea>
-                <button type="Submit">Send</button>
-            </form>
-        </div>
-        <div>
-            <iframe src="https://www.openstreetmap.org/export/embed.html" title="Campus
-                map" width="100%" height="250"></iframe>
-            <div class="contact-links">
-                <a href="https://github.com/Vyshnavi-Pati" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <a href="https://www.linkedin.com/in/pati-vyshnavi09/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                <a href="mailto:n230182@rguktn.ac.in">Email</a>
+    <main>
+        <section class="second-header" id="home">
+            <h2 class="greeting" id="greeting"></h2>
+            <p>Be happy to become successful, just don't let success be the only thing that makes you happy.</p>
+            <div class="profile-picture">
+                <img src="images/1.png" alt="Vyshnavi Pati profile photograph" class="profile-default">
+                <img src="images/2.png" alt="Vyshnavi Pati alternate profile photograph" class="profile-hover">
             </div>
-        </div>
-    </div>
+        </section>
+        <section class="about" id="about">
+            <h3>About me</h3>
+            <p>I am Vyshnavi Pati, a B.Tech Computer Science student at RGUKT Nuzvid. I have a strong academic background in science and mathematics and enjoy learning programming and exploring new technologies. I have been working on projects involving Python, Machine Learning and AI, while continuously developing my technical knowledge and problem-solving skills.</p>
+            <h4>My Interests</h4>
+            <ol>
+                <li>Programming and problem-solving</li>
+                <li>Artificial Intelligence and Machine Learning</li>
+                <li>Exploring new technologies</li>
+                <li>Science and mathematics</li>
+            </ol>
+        </section>
+        <section class="education-section">
+            <table id="education">
+                <caption>Education</caption>
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>Institute</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>B-Tech CSE</td>
+                        <td>RGUKT Nuzvid</td>
+                        <td>2025-2029</td>
+                    </tr>
+                    <tr>
+                        <td>PUC</td>
+                        <td>RGUKT Nuzvid</td>
+                        <td>2023-2025</td>
+                    </tr>
+                    <tr>
+                        <td>SSC</td>
+                        <td>ZPHS Vullipalem</td>
+                        <td>2021-2023</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="skills">
+            <h3>Skills</h3>
+            <ul>
+                <li>Python Programming</li>
+                <li>C/C++ Programming</li>
+                <li>Java Programming</li>
+                <li>AI Engineering</li>
+                <li>SQL & Database Management</li>
+                <li>Prompt Engineering</li>
+            </ul>
+        </section>
+        <section class="projects" id="projects">
+            <h3>Projects</h3>
+            <div class="project-list" id="project-list"></div>
+        </section>
+        <section id="contact">
+            <div class="contact-form">
+                <h3>Contact</h3>
+                <form id="contactForm" action="#" method="post" novalidate>
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name">
+                    <label for="mail">Your Email</label>
+                    <input type="email" id="mail" name="mail" placeholder="Enter your email">
+                    <label for="msg">Your Message</label>
+                    <textarea id="msg" name="msg" rows="3" placeholder="Enter your message"></textarea>
+                    <button type="submit">Send</button>
+                    <p id="formErrors" aria-live="polite"></p>
+                </form>
+            </div>
+            <div class="contact-details">
+                <iframe src="https://www.openstreetmap.org/export/embed.html" title="Campus map"></iframe>
+                <div class="contact-links">
+                    <a href="https://github.com/Vyshnavi-Pati" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/pati-vyshnavi09/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="mailto:n230182@rguktn.ac.in">Email</a>
+                </div>
+            </div>
+        </section>
+    </main>
     <footer>
-        <p>&copy; 2026 Vyshnavi Pati</p>
-        <a href="#top" class="back-to-top">Back to Top</a>
+        <p>&copy; <span id="year"></span> Vyshnavi Pati</p>
+        <a href="#top" class="back-to-top" id="backToTop">Back to Top</a>
     </footer>
-
 </body>
 </html>
