@@ -134,4 +134,5 @@ window.addEventListener("scroll", function() {
     }
 });
 
+
 alert("Welcome to Vyshnavi's portfolio!");
